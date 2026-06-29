@@ -1,0 +1,63 @@
+{
+  "app_name": "Zenith Earn",
+  "navigation_type": "tabs",
+  "theme_colors": {
+    "primary": "#6366F1",
+    "secondary": "#8B5CF6"
+  },
+  "pages": [
+    {
+      "id": "biorhythm",
+      "component_name": "BiorhythmPage",
+      "title": "Biorhythm",
+      "description": "Display user's biorhythm cycles (physical, emotional, intellectual) with daily insights and recommendations to optimize productivity",
+      "type": "core"
+    },
+    {
+      "id": "earn",
+      "component_name": "TapToEarnPage",
+      "title": "Earn",
+      "description": "Web3 tap-to-earn interface where users tap to accumulate tokens/rewards, displays current balance and earning rate",
+      "type": "core"
+    },
+    {
+      "id": "wallet",
+      "component_name": "WalletPage",
+      "title": "Wallet",
+      "description": "User's token wallet showing earned balance with basic view of holdings",
+      "type": "core"
+    },
+    {
+      "id": "exchange",
+      "component_name": "ExchangePage",
+      "title": "Exchange",
+      "description": "Token exchange interface where users can swap or redeem earned tokens for in-app benefits or external currencies",
+      "type": "placeholder",
+      "suggested_prompt": "Build the exchange page with token swap functionality, payment processing integration, exchange rates, and transaction history for converting earned tokens"
+    },
+    {
+      "id": "tasks",
+      "component_name": "TasksPage",
+      "title": "Tasks",
+      "description": "Productivity and task management interface aligned with biorhythm insights",
+      "type": "placeholder",
+      "suggested_prompt": "Create task management page with task creation, completion tracking, biorhythm-optimized task scheduling, and productivity analytics dashboard"
+    },
+    {
+      "id": "social",
+      "component_name": "SocialPage",
+      "title": "Social",
+      "description": "Social sharing features for biorhythm insights and achievements",
+      "type": "placeholder",
+      "suggested_prompt": "Add social sharing page with share to social platforms, achievement badges, leaderboards, and community features"
+    },
+    {
+      "id": "admin",
+      "component_name": "AdminPanelPage",
+      "title": "Admin Panel",
+      "description": "Administrative dashboard for managing users, monitoring analytics, and platform oversight",
+      "type": "placeholder",
+      "suggested_prompt": "Build admin panel with user management, analytics dashboard, token economy controls, content moderation, and platform metrics with authentication and role-based access"
+    }
+  ]
+}
