@@ -31,9 +31,8 @@
       "id": "exchange",
       "component_name": "ExchangePage",
       "title": "Exchange",
-      "description": "Token exchange interface where users can swap or redeem earned tokens for in-app benefits or external currencies",
-      "type": "placeholder",
-      "suggested_prompt": "Build the exchange page with token swap functionality, payment processing integration, exchange rates, and transaction history for converting earned tokens"
+      "description": "Full token exchange with ZNT→USD/ETH/BTC swap interface, live price card with sparkline, market data stats, exchange rates, transaction history, animated swap flow with success feedback",
+      "type": "core"
     },
     {
       "id": "tasks",
