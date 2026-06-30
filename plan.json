@@ -2,8 +2,8 @@
   "app_name": "Zenith Earn",
   "navigation_type": "tabs",
   "theme_colors": {
-    "primary": "#6366F1",
-    "secondary": "#8B5CF6"
+    "primary": "#E53935",
+    "secondary": "#C62828"
   },
   "pages": [
     {

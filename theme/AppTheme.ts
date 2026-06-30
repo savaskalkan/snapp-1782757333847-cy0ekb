@@ -2,11 +2,11 @@
 
 export const Theme = {
   colors: {
-    primary: '#6366F1',
-    primaryDark: '#4F46E5',
-    primaryLight: '#818CF8',
-    secondary: '#8B5CF6',
-    accent: '#A78BFA',
+    primary: '#E53935',
+    primaryDark: '#B71C1C',
+    primaryLight: '#EF9A9A',
+    secondary: '#C62828',
+    accent: '#FF5252',
     // Backgrounds & surfaces
     background: '#0A0A0F',
     backgroundSecondary: '#12121A',
@@ -19,7 +19,7 @@ export const Theme = {
     textMuted: '#5A5A7A',
     textInverse: '#0A0A0F',
     // Lines & states
-    border: 'rgba(99,102,241,0.2)',
+    border: 'rgba(229,57,53,0.2)',
     divider: 'rgba(255,255,255,0.06)',
     disabled: '#2E2E45',
     placeholder: '#5A5A7A',
@@ -28,17 +28,17 @@ export const Theme = {
     error: '#EF4444',
     danger: '#EF4444',
     warning: '#F59E0B',
-    info: '#6366F1',
+    info: '#E53935',
     // Neutrals
     white: '#FFFFFF',
     black: '#000000',
     transparent: 'transparent',
     // Gradient presets
     gradient: {
-      primary: ['#6366F1', '#8B5CF6'],
-      secondary: ['#8B5CF6', '#A78BFA'],
+      primary: ['#E53935', '#C62828'],
+      secondary: ['#C62828', '#FF5252'],
       success: ['#10B981', '#34D399'],
-      info: ['#6366F1', '#3B82F6'],
+      info: ['#E53935', '#EF5350'],
       warning: ['#F59E0B', '#FBBF24'],
       danger: ['#EF4444', '#F87171'],
       dark: ['#0A0A0F', '#1A1A28'],
@@ -52,7 +52,7 @@ export const Theme = {
     },
     // Tab bar / selection states
     selection: {
-      active: '#6366F1',
+      active: '#E53935',
       inactive: '#3A3A5A',
     },
   },
@@ -82,35 +82,35 @@ export const Theme = {
       elevation: 0,
     },
     xs: {
-      shadowColor: '#6366F1',
+      shadowColor: '#E53935',
       shadowOffset: { width: 0, height: 1 },
       shadowOpacity: 0.08,
       shadowRadius: 2,
       elevation: 1,
     },
     sm: {
-      shadowColor: '#6366F1',
+      shadowColor: '#E53935',
       shadowOffset: { width: 0, height: 2 },
       shadowOpacity: 0.12,
       shadowRadius: 6,
       elevation: 3,
     },
     md: {
-      shadowColor: '#6366F1',
+      shadowColor: '#E53935',
       shadowOffset: { width: 0, height: 4 },
       shadowOpacity: 0.18,
       shadowRadius: 12,
       elevation: 6,
     },
     lg: {
-      shadowColor: '#6366F1',
+      shadowColor: '#E53935',
       shadowOffset: { width: 0, height: 8 },
       shadowOpacity: 0.24,
       shadowRadius: 20,
       elevation: 12,
     },
     xl: {
-      shadowColor: '#6366F1',
+      shadowColor: '#E53935',
       shadowOffset: { width: 0, height: 12 },
       shadowOpacity: 0.32,
       shadowRadius: 32,
